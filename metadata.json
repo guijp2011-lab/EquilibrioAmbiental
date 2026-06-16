@@ -1,5 +1,6 @@
 {
   "name": "Equilíbrio Ambiental",
-  "description": "Especialistas em Controle de Pragas e Sanitização com foco em sustentabilidade e eficiência.",
-  "requestFramePermissions": []
+  "description": "Controle de pragas e sanitização de ambientes com excelência e segurança.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

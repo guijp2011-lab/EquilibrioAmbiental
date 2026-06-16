@@ -1,22 +1,15 @@
 import Link from 'next/link';
-import { ChevronLeft } from 'lucide-react';
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-6">
-      <div className="max-w-md w-full text-center">
-        <div className="bg-emerald-100 text-emerald-600 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-8">
-          <span className="text-4xl font-black">404</span>
-        </div>
-        <h1 className="text-3xl font-black text-slate-900 mb-4">Página não encontrada</h1>
-        <p className="text-slate-600 mb-10">
-          Desculpe, a página que você está procurando não existe ou foi movida.
-        </p>
-        <Link 
+    <div className="min-h-screen flex flex-col items-center justify-center p-6 bg-slate-50">
+      <div className="bg-white p-12 rounded-[40px] shadow-xl border border-slate-100 text-center max-w-md">
+        <h2 className="text-3xl font-black text-slate-900 mb-4">404</h2>
+        <p className="text-slate-600 mb-8">Página não encontrada.</p>
+        <Link
           href="/"
-          className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-4 rounded-2xl font-bold transition-all shadow-xl shadow-emerald-500/20"
+          className="px-8 py-4 bg-emerald-600 text-white rounded-2xl font-black shadow-xl shadow-emerald-200 hover:bg-emerald-700 transition-all inline-block"
         >
-          <ChevronLeft size={20} />
           Voltar para o Início
         </Link>
       </div>

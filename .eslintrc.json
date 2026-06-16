@@ -1,3 +1,4 @@
 {
-  "extends": "next"
+  "extends": ["next/core-web-vitals", "next/typescript"],
+  "ignorePatterns": ["dist/**", ".next/**", "out/**", "dist", ".next", "out"]
 }
